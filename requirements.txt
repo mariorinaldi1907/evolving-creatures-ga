@@ -1,0 +1,7 @@
+pybullet
+numpy
+pandas
+matplotlib
+seaborn
+noise  # only needed by prepare_shapes.py
+jupyter
