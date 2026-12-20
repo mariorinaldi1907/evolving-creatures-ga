@@ -77,4 +77,4 @@ Python, PyBullet, NumPy, pandas, Matplotlib, Seaborn, noise (Perlin noise for te
 
 ## Background
 
-Coursework for the Artificial Intelligence module (CM3020) of my BSc Computer Science (University of London). The genome, creature and simulation classes started from the course's starter code. The mountain environment, GA loop, experiments and analysis are mine.
+Coursework for the Artificial Intelligence module (CM3020) of my BSc Computer Science. The genome, creature and simulation classes started from the course's starter code. The mountain environment, GA loop, experiments and analysis are mine.
